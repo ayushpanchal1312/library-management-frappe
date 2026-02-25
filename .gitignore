@@ -5,3 +5,12 @@
 tags
 node_modules
 __pycache__
+__pycache__/
+*.pyc
+node_modules/
+.env
+*.log
+.DS_Store
+sites/
+env/
+*.sqlite3
